@@ -5,8 +5,8 @@
 # app carries in Contents/MacOS, linked onto PATH. The command alone, and
 # Linux, is the gglib-cli formula.
 cask "gglib" do
-  version "0.40.0"
-  sha256 "308cc5dc726099080dffae862807941bb16e59762afea4ce3f7b01c649571488"
+  version "0.41.0"
+  sha256 "39758f19be895c7957cd960d26385274098e882dc6671175e5e82ec59b34fd97"
 
   url "https://github.com/mmogr/gglib/releases/download/v#{version}/gglib-gui-#{version}-aarch64-apple-darwin.dmg"
   name "gglib"

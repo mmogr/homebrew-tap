@@ -6,20 +6,20 @@
 class GglibCli < Formula
   desc "Local model runtime and OpenAI-compatible proxy for llama.cpp (command only)"
   homepage "https://github.com/mmogr/gglib"
-  version "0.40.0"
+  version "0.41.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
       url "https://github.com/mmogr/gglib/releases/download/v#{version}/gglib-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "be031dca81e9dd9499765b3f1eb3aa1adc68497716b9899a4c22e785870071ba"
+      sha256 "39feba81cb06ec515ba9731b92b7049af08915b04d5492fcd3564487868e0cda"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/mmogr/gglib/releases/download/v#{version}/gglib-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3bde801ecbc231ebb26fc9af2d37f6da9d2ec151dd2af528d073eb50869d61aa"
+      sha256 "2e90c4d4bb0f5b5fcf8ab8c4bfb598d3ffbfb0a52e8d3219b96a5135cb5a7f5e"
     end
     depends_on "alsa-lib"
   end
